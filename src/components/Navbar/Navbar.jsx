@@ -1,6 +1,5 @@
 import React from "react";
 import { IoMdMenu } from "react-icons/io";
-import Logo from "../../assets/logo.png";
 import ResponsiveMenu from "./ResponsiveMenu";
 import { NavMenu } from "../../MockData/navData";
 
@@ -14,7 +13,7 @@ const Navbar = () => {
       >
         <div className=" container xl:max-w-[1320px] px-6 py-6 flex justify-between items-center mx-auto ">
           {/* Logo section  */}
-          < h1 className="text-4xl font-bold text-white"> Educa</h1>
+          < h1 className="text-4xl font-bold font-Montserrat text-white"> <span className="text-orange-400">E</span>duc<span className="text-emerald-500">a</span></h1>
           {/* Menu section  */}
           <div className="hidden xl:block">
             <ul className="flex items-center gap-12  ">
